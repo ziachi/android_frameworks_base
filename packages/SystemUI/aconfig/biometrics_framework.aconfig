@@ -1,0 +1,34 @@
+package: "com.android.systemui"
+container: "system"
+
+# NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
+
+flag {
+    name: "bp_colors"
+    namespace: "biometrics_framework"
+    description: "Updates colors in biometric prompt"
+    bug: "389744739"
+}
+
+flag {
+    name: "cont_auth_plugin"
+    namespace: "biometrics_framework"
+    description: "Plugin and related API hooks for contextual auth plugins"
+    bug: "373600589"
+}
+
+flag {
+    name: "biometrics_onboarding_education"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "glanceable_hub_v"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}

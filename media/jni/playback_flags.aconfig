@@ -1,0 +1,17 @@
+package: "com.android.media.playback.flags"
+container: "system"
+
+flag {
+  name: "mediametadataretriever_default_rgba8888"
+  namespace: "media_solutions"
+  description: "Change MediaMetadataRetriever to use RGBA8888 for bitmap handling by default."
+  bug: "298965955"
+}
+
+flag {
+    name: "mediametadataretriever_default_rgba"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}

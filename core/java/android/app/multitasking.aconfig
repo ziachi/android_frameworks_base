@@ -1,0 +1,58 @@
+package: "android.app"
+container: "system"
+
+flag {
+    name: "enable_pip_ui_state_callback_on_entering"
+    is_exported: true
+    namespace: "multitasking"
+    description: "Enables PiP UI state callback on entering"
+    bug: "303718131"
+}
+
+flag {
+    name: "enable_tv_implicit_enter_pip_restriction"
+    is_exported: true
+    namespace: "tv_system_ui"
+    description: "Enables restrictions to PiP entry on TV for setAutoEnterEnabled and lifecycle methods"
+    bug: "283115999"
+}
+
+flag {
+    name: "fix_calling_uid_from_cps"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "notification_classification"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "notification_silent_flag"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "notification_vibration_in_sound_uri"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "prevent_zen_device_effects_while_driving"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}

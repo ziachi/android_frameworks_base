@@ -1,0 +1,51 @@
+package: "android.view.flags"
+container: "system"
+
+flag {
+    name: "customizable_window_headers"
+    is_exported: true
+    namespace: "lse_desktop_experience"
+    description: "Flag to control the caption bar appearance and to fit app content in its empty space"
+    bug: "316387515"
+    is_fixed_read_only: true
+}
+
+flag {
+    name: "arr_setframerate_api"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "arr_setframerate_gte_enum"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "jank_api"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "toolkit_frame_rate_animation_bugfix_"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
+
+flag {
+    name: "toolkit_frame_rate_touch_boost_"
+    is_exported: true
+    namespace: "matrixx_compat"
+    description: "Added for Matrixx frameworks/base compatibility"
+    bug: "0"
+}
